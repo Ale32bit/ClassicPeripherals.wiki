@@ -1,0 +1,1 @@
+Radio Towers are multiblock structures capable of transmitting and receiving radio network messages.
