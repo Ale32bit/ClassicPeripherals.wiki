@@ -29,6 +29,15 @@ The network name of the Radio Tower peripheral is `radio_tower`, you can wrap it
 * `getFrequency(): number` Get the frequency of the tower.
 * `getHeight(): number` Get the height of the tower.
 
+## Event
+
+Upon receiving a message from the radio network, tuned to the frequency of the tower, the `radio_message` event will be fired to all computers connected to the peripheral:
+
+1. `string`: The event name. Always `radio_message`.
+2. `string`: The side of the peripheral that received the message.
+3. `string`: The message data.
+4. `number`: The distance between the sender and the receiver.
+
 ## Small radio antenna
 
 A single-block radio antenna can be crafted, but will only be able to receive messages.
