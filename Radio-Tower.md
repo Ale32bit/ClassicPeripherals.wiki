@@ -7,4 +7,4 @@ To build one you need:
 
 Place the **base**, then the **segments**, and finally the **antenna** to complete the build.
 
-<img width="442" alt="c994eeb3dde06488e3e618e57bb36d4b34e3e469" src="https://github.com/user-attachments/assets/29b0dc4f-2dea-4b49-b54f-1e72e7afbefe"/>
+<img width="221" alt="c994eeb3dde06488e3e618e57bb36d4b34e3e469" src="https://github.com/user-attachments/assets/29b0dc4f-2dea-4b49-b54f-1e72e7afbefe"/>
