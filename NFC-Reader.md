@@ -1,0 +1,36 @@
+The NFC Reader is a peripheral capable of reading and writing data from/to NFC Cards.
+
+A NFC Card is capable of holding string data up to **128 characters** and the `readonly` flag can be irreversibly enabled to prevent further writes.
+
+You can also put dyes along the NFC Card in a crafting table to dye the card.
+
+<img width="500" alt="d0c25a2b72f10ec016dc1913e1d81046be658f18" src="https://github.com/user-attachments/assets/4b8bf71d-41b4-48d3-970e-51ed53d084ef" />
+
+## Methods
+
+The network name of the NFC Reader peripheral is `nfc_reader`, you can wrap it via the peripheral functions like `peripheral.wrap` or `peripheral.find`.
+
+* `write(data: string[, label: string|nil[, readonly: boolean]]): void` Submit data to write on the next NFC Card that interacts with the reader.
+  * `data`: Data to write up to 128 characters.
+  * `label`: Label to set on the card. Set to `nil` to clear.
+  * `readonly`: Irreversibly flag the card as read-only, this will prevent further writes to the card.
+* `cancelWrite(): void` Cancel the submitted write command.
+
+## Events
+
+### `nfc_data`
+
+Upon interacting with the reader while holding a NFC Card with data, the `nfc_data` event is fired to all computers connected to the peripheral.
+
+1. `string`: The event name. Always `nfc_data`.
+2. `string`: The side of the peripheral that read the card.
+3. `string`: The card data.
+
+### `nfc_write`
+
+Upon attempting to write data to a NFC Card, the `nfc_write` event is fired to all computers connected to the peripheral.
+
+1. `string`: The event name. Always `nfc_write`.
+2. `string`: The side of the peripheral that tried to write data to a card.
+3. `boolean`: Whether the write attempt was successful.
+4. `reason`: Reason message of the attempt: `"success"` for successful write; `"readonly"` for failed write due to read-only card.
