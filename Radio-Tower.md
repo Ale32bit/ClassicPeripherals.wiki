@@ -1,5 +1,15 @@
 Radio Towers are multiblock structures capable of transmitting and receiving radio network messages.
 
+A radio tower can be up to 24 blocks tall and each block added to it increments the maximum range of the antenna by **128** blocks.
+
+The maximum possible range is **3072** blocks.
+
+The initial **85% range** is considered safe for data integrity. Beyond this range data will get linearly corrupted the further you go until out of range.
+
+The antenna, also called head, transmits at its maximum range when it is above **y96**. Below this height the range decreases exponentially.
+
+## Setup
+
 To build one you need:
 * 1x Radio Tower Base
 * 0 to 22x Radio Tower Segments
@@ -7,4 +17,20 @@ To build one you need:
 
 Place the **base**, then the **segments**, and finally the **antenna** to complete the build.
 
-<img width="221" alt="c994eeb3dde06488e3e618e57bb36d4b34e3e469" src="https://github.com/user-attachments/assets/29b0dc4f-2dea-4b49-b54f-1e72e7afbefe"/>
+<img width="220" alt="c994eeb3dde06488e3e618e57bb36d4b34e3e469" src="https://github.com/user-attachments/assets/29b0dc4f-2dea-4b49-b54f-1e72e7afbefe"/>
+
+## Methods
+
+The network name of the Radio Tower peripheral is `radio_tower`, you can wrap it via the peripheral functions like `peripheral.wrap` or `peripheral.find`.
+
+* `broadcast(data: string): void` Broadcast a message to the radio network.
+* `isValid(): boolean` Get whether the radio tower is built correctly and is able to transmit and/or receive.
+* `setFrequency(frequency: number): void` Set the frequency of the tower. It can be **any integer between 0 and 65535 (inclusive)**.
+* `getFrequency(): number` Get the frequency of the tower.
+* `getHeight(): number` Get the height of the tower.
+
+## Small radio antenna
+
+A single-block radio antenna can be crafted, but will only be able to receive messages.
+
+<img width="200" alt="1c74263a93e9383d8d867c0e44ee625d21ae94a4" src="https://github.com/user-attachments/assets/31bad7ae-2263-470c-84d8-0ba397e9b779" />
