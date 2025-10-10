@@ -33,4 +33,4 @@ Upon attempting to write data to a NFC Card, the `nfc_write` event is fired to a
 1. `string`: The event name. Always `nfc_write`.
 2. `string`: The side of the peripheral that tried to write data to a card.
 3. `boolean`: Whether the write attempt was successful.
-4. `reason`: Reason message of the attempt: `"success"` for successful write; `"readonly"` for failed write due to read-only card.
+4. `string`: Reason message of the attempt: `"success"` for successful write; `"readonly"` for failed write due to read-only card.
