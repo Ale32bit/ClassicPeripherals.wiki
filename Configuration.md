@@ -33,6 +33,9 @@ radioTowerLossFactor = 0.15
 # range: 1 - 2147483647
 # default: 8388608
 radioTowerMaxMessageSize = 8388608
+# Whether the Mini Antenna can broadcast instead of just receiving.
+# default: true
+antennaCanBroadcast = true
 # The maximum size in bytes of the NFC card and RFID badge data.
 # range: 1 - 2147483647
 # default: 128
