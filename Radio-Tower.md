@@ -24,6 +24,7 @@ Place the **base**, then the **segments**, and finally the **antenna** to comple
 The network name of the Radio Tower peripheral is `radio_tower`, you can wrap it via the peripheral functions like `peripheral.wrap` or `peripheral.find`.
 
 * `broadcast(data: string): void` Broadcast a message to the radio network.
+* `canBroadcast(): boolean` Whether a Radio Tower peripheral is capable of broadcasting data.
 * `isValid(): boolean` Get whether the radio tower is built correctly and is able to transmit and/or receive.
 * `setFrequency(frequency: number): void` Set the frequency of the tower. It can be **any integer between 0 and 65535 (inclusive)**.
 * `getFrequency(): number` Get the frequency of the tower.
