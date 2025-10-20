@@ -38,8 +38,10 @@ Upon receiving a message from the radio network, tuned to the frequency of the t
 3. `string`: The message data.
 4. `number`: The distance between the sender and the receiver.
 
-## Small radio antenna
+## Mini radio antenna
 
-A single-block radio antenna can be crafted, but will only be able to receive messages.
+A single-block radio antenna can be crafted, but will only be able to broadcast to and receive from radio towers, and relies on their range.
+
+This antenna can be attached to Pocket Computers and Turtles.
 
 <img width="200" alt="1c74263a93e9383d8d867c0e44ee625d21ae94a4" src="https://github.com/user-attachments/assets/31bad7ae-2263-470c-84d8-0ba397e9b779" />
