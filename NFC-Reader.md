@@ -34,3 +34,17 @@ Upon attempting to write data to a NFC Card, the `nfc_write` event is fired to a
 2. `string`: The side of the peripheral that tried to write data to a card.
 3. `boolean`: Whether the write attempt was successful.
 4. `string`: Reason message of the attempt: `"success"` for successful write; `"readonly"` for failed write due to read-only card.
+
+## Pocket computer behaviour (since 0.3.0)
+
+Pocket computers come with a 2-way NFC adapter pre-installed, usable by loading the module `os.nfc` (`require("os.nfc")`).
+
+Using a NFC Card with data on a player will enqueue the "nfc_data" event to all pocket computers of the target player, with the side parameter being `"internal"`.
+
+Furthermore, pocket computers are capable of acting like NFC writers and readers, interfacing with other pocket computers and even NFC Readers peripherals.
+
+Calling the NFC module method `#write(data: string)` will make NFC ready to send data to a target, which will then clear the data.
+
+Interacting with a player while crouching, or interacting with a NFC Reader, will behave the same as NFC Cards.
+
+Interacting with a NFC Reader in write mode (yellow status light) will emit the `nfc_data` event on the pocket computer.
