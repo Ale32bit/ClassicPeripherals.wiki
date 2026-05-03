@@ -35,7 +35,7 @@ The network name of the Cryptographic Accelerator peripheral is `cryptographic_a
 ### Symmetric Encryption
 
 * `encryptAes(data: string, key: string, iv: string): string` Encrypt a string using AES algorithm with **CBC**.
-* `decryptAex(data: string, key: string, iv: string): string` Decrypt a string using AES algorithm with **CBC**.
+* `decryptAes(data: string, key: string, iv: string): string` Decrypt a string using AES algorithm with **CBC**.
 
 ### Asymmetric Encryption and signing
 
