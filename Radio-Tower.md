@@ -39,6 +39,27 @@ Upon receiving a message from the radio network, tuned to the frequency of the t
 3. `string`: The message data.
 4. `number`: The distance between the sender and the receiver.
 
+## Radio Tower Range
+
+The formula to calculate the maximum range of the radio tower is as follow:
+
+$$\large
+\text{EMR} = \begin{cases}
+t_h\cdot s_r\cdot 1.0375^{(y-96)}&y \lt 96 \\
+t_h\cdot s_r&y \ge 96 \\
+\end{cases}
+$$
+
+Where:
+- $y$ is the Y coordinate of the antenna (the top-most block).
+- $t_h$ is the total height of the antenna tower.
+- $s_r$ is the `radioTowerSegmentRange` configuration value (128 by default).
+- $\text{EMR}$ is the EffectiveMaxRange of the tower.
+
+Graph of the range with default configurations and maximum total height of the tower for different Y levels of the antenna:
+
+[<img width="1200" height="800" alt="radio-range" src="https://github.com/user-attachments/assets/aa5ae39b-e218-4b4b-9633-21fbfb0b51ae" />](https://www.desmos.com/calculator/wbyh3nkjsy)
+
 ## Mini radio antenna
 
 A single-block radio antenna can be crafted, but will only be able to broadcast to and receive from radio towers, and relies on their range.
