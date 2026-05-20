@@ -16,6 +16,8 @@ The network name of the NFC Reader peripheral is `nfc_reader`, you can wrap it v
   * `readonly`: Irreversibly flag the card as read-only, this will prevent further writes to the card.
   * `privateKey`: A 32-bytes long string. Will emit its public key on swipe. (only compatible with NFC Cards).
 * `cancelWrite(): void` Cancel the submitted write command.
+* `sign(data: string): string` Submit data to sign with the NFC Card holding a private key.
+* `cancelSign(): void` Cancel the pending signing action.
 
 ## Events
 
@@ -36,6 +38,15 @@ Upon attempting to write data to a NFC Card, the `nfc_write` event is fired to a
 2. `string`: The side of the peripheral that tried to write data to a card.
 3. `boolean`: Whether the write attempt was successful.
 4. `string`: Reason message of the attempt: `"success"` for successful write; `"readonly"` for failed write due to read-only card.
+
+### `nfc_sign`
+
+When signing a message with a NFC Card, while in signing mode, the `nfc_sign` event is fired to all computers connected to the peripheral.
+
+1. `string`: The event name. Always `nfc_sign`.
+2. `string`: The side of the peripheral that signed the data.
+3. `string`: The signature of the message.
+4. `string`: The public key of the NFC Card.
 
 ## Pocket computer behaviour (since 0.3.0)
 
