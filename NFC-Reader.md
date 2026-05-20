@@ -10,10 +10,11 @@ You can also put dyes along the NFC Card in a crafting table to dye the card.
 
 The network name of the NFC Reader peripheral is `nfc_reader`, you can wrap it via the peripheral functions like `peripheral.wrap` or `peripheral.find`.
 
-* `write(data: string[, label: string|nil[, readonly: boolean]]): void` Submit data to write on the next NFC Card that interacts with the reader.
+* `write(data: string, label: string|nil, readonly: boolean|nil, privateKey: string|nil): void` Submit data to write on the next NFC Card that interacts with the reader.
   * `data`: Data to write up to 128 characters.
   * `label`: Label to set on the card. Set to `nil` to clear.
   * `readonly`: Irreversibly flag the card as read-only, this will prevent further writes to the card.
+  * `privateKey`: A 32-bytes long string. Will emit its public key on swipe. (only compatible with NFC Cards).
 * `cancelWrite(): void` Cancel the submitted write command.
 
 ## Events
@@ -25,6 +26,7 @@ Upon interacting with the reader while holding a NFC Card with data, the `nfc_da
 1. `string`: The event name. Always `nfc_data`.
 2. `string`: The side of the peripheral that read the card.
 3. `string`: The card data.
+4. `string`: The NFC Card public key.
 
 ### `nfc_write`
 
