@@ -49,7 +49,7 @@ The network name of the Cryptographic Accelerator peripheral is `cryptographic_a
 * `sign(message: string, privateKey: string): string` Sign a message using a private key.
 * `verify(message: string, signature: string, publicKey: string): boolean` Verify whether a message has been signed with the correct key pair.
 
-### Key Exchange functions (X25519)
+#### Key Exchange functions (X25519)
 
 * `deriveEcdhPublicKey(privateKey: string): string` Derive the X25519 public key from a private key.
 * `computeSharedSecret(privateKey: string, peerPublicKey: string): string` Use your private key and the peer's public key to compute the shared secret.
