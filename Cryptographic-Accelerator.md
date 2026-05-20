@@ -37,11 +37,19 @@ The network name of the Cryptographic Accelerator peripheral is `cryptographic_a
 * `encryptAes(data: string, key: string, iv: string): string` Encrypt a string using AES algorithm with **CBC**.
 * `decryptAes(data: string, key: string, iv: string): string` Decrypt a string using AES algorithm with **CBC**.
 
-### Asymmetric Encryption and signing
+### Asymmetric Signing and Key Exchange
 
 #### Note: Curve25519 (Elliptic Curve) algorithm is used in the following methods.
 
-* `generatePrivateKey(): string` Generate a new private key.
-* `derivePublicKey(privateKey: string): string` Derive the public key from a private key.
+* `generatePrivateKey(): string` Generate a new private key for Ed25519 and X25519.
+
+#### Signing functions (Ed25519)
+
+* `derivePublicKey(privateKey: string): string` Derive the Ed25519 public key from a private key.
 * `sign(message: string, privateKey: string): string` Sign a message using a private key.
 * `verify(message: string, signature: string, publicKey: string): boolean` Verify whether a message has been signed with the correct key pair.
+
+### Key Exchange functions (X25519)
+
+* `deriveEcdhPublicKey(privateKey: string): string` Derive the X25519 public key from a private key.
+* `computeSharedSecret(privateKey: string, peerPublicKey: string): string` Use your private key and the peer's public key to compute the shared secret.
