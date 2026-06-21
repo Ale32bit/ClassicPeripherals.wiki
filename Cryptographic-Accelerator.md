@@ -10,14 +10,14 @@ The network name of the Cryptographic Accelerator peripheral is `cryptographic_a
 
 #### Note: `hex` arguments are by default `true` unless explicitly set.
 
-* `md5(data: string, [hex: boolean]): table` Hash data with the `MD5` algorithm.
-* `sha1(data: string, [hex: boolean]): table` Hash data with the `SHA1` algorithm.
-* `sha256(data: string, [hex: boolean]): table` Hash data with the `SHA256` algorithm.
-* `sha512(data: string, [hex: boolean]): table` Hash data with the `SHA512` algorithm.
-* `hmacMd5(key: string, data: string, [hex: boolean]): table` Hash data with the `MD5` algorithm and HMAC key.
-* `hmacSha1(key: string, data: string, [hex: boolean]): table` Hash data with the `SHA1` algorithm and HMAC key.
-* `hmacSha256(key: string, data: string, [hex: boolean]): table` Hash data with the `SHA256` algorithm and HMAC key.
-* `hmacSha512(key: string, data: string, [hex: boolean]): table` Hash data with the `SHA512` algorithm and HMAC key.
+* `md5(data: string, [hex: boolean]): string` Hash data with the `MD5` algorithm.
+* `sha1(data: string, [hex: boolean]): string` Hash data with the `SHA1` algorithm.
+* `sha256(data: string, [hex: boolean]): string` Hash data with the `SHA256` algorithm.
+* `sha512(data: string, [hex: boolean]): string` Hash data with the `SHA512` algorithm.
+* `hmacMd5(key: string, data: string, [hex: boolean]): string` Hash data with the `MD5` algorithm and HMAC key.
+* `hmacSha1(key: string, data: string, [hex: boolean]): string` Hash data with the `SHA1` algorithm and HMAC key.
+* `hmacSha256(key: string, data: string, [hex: boolean]): string` Hash data with the `SHA256` algorithm and HMAC key.
+* `hmacSha512(key: string, data: string, [hex: boolean]): string` Hash data with the `SHA512` algorithm and HMAC key.
 
 
 ### Random
@@ -29,8 +29,8 @@ The network name of the Cryptographic Accelerator peripheral is `cryptographic_a
 
 ### Encoding
 
-* `encodeBase64(data: string)` Encode a string to Base64.
-* `decodeBase64(data: string)` Decode a Base64 string.
+* `encodeBase64(data: string): string` Encode a string to Base64.
+* `decodeBase64(data: string): string` Decode a Base64 string.
 
 ### Symmetric Encryption
 
