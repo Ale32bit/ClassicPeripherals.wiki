@@ -47,6 +47,10 @@ rfidScanRange = 8
 # Enable the Ender Modem nerf.
 # default: true
 enderModemNerf = true
+# Ender Modem cross-dimensional range.
+# range: 1.0 - 3.4028234663852886E38
+# default: 8.0
+enderModemCrossDimensionalRange = 8.0
 # Enable the improvement of the Redstone Relay event.
 # default: true
 betterRedstoneRelayEvent = true
