@@ -8,7 +8,7 @@ The initial **85% range** is considered safe for data integrity. Beyond this ran
 
 The antenna, also called head, transmits at its maximum range when it is above **y96**. Below this height the range decreases exponentially.
 
-Radio messages are limited to the default maximum size of **8 MiB* (8,388,608 bytes), changeable in the configuration file.
+Radio messages are limited to the default maximum size of **8 MiB** (8,388,608 bytes), changeable in the configuration file.
 
 ## Setup
 
