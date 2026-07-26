@@ -54,7 +54,7 @@ The network name of the Cryptographic Accelerator peripheral is `cryptographic_a
 * `deriveEcdhPublicKey(privateKey: string): string` Derive the X25519 public key from a private key.
 * `computeSharedSecret(privateKey: string, peerPublicKey: string): string` Use your private key and the peer's public key to compute the shared secret.
 
-### Compression
+### Compression (0.6.0+)
 
 * `deflate(data: string): string` Compress data using the DEFLATE compression algorithm.
 * `inflate(data: string): string` Decompress data using the DEFLATE compression algorithm.
