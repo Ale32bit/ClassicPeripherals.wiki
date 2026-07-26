@@ -19,6 +19,20 @@ The network name of the Cryptographic Accelerator peripheral is `cryptographic_a
 * `hmacSha256(key: string, data: string, [hex: boolean]): string` Hash data with the `SHA256` algorithm and HMAC key.
 * `hmacSha512(key: string, data: string, [hex: boolean]): string` Hash data with the `SHA512` algorithm and HMAC key.
 
+#### BLAKE3 (upcoming)
+
+* `blake3(data: string, [hex: boolean], [mode: string], [param: string], [outputSize: number]): string` Hash data with the `BLAKE3` algorithm.
+
+##### Modes
+
+* `hash`: Hash data. The `param` argument is ignored.
+* `keyed`: Hash data with a key, requires `param` argument to be a 32-bytes string key.
+* `derive`: Hash data with a context string, requires `param` argument to be a string of any length.
+
+##### Output Size
+
+The BLAKE3 algorithm allows to set the output size of the digest (returned string). By default it is `32` bytes (256 bit).
+The output size is limited up to `4096` bytes for ComputerCraft performance reasons.
 
 ### Random
 
