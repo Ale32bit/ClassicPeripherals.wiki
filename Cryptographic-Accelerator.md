@@ -44,7 +44,7 @@ The output size is limited up to `4096` bytes for ComputerCraft performance reas
 ### Encoding
 
 * `encodeBase64(data: string): string` Encode a string to Base64.
-* `decodeBase64(data: string): string` Decode a Base64 string.
+* `decodeBase64(data: string): string` Decode a Base64 string or return nil if input is invalid.
 
 ### Symmetric Encryption
 
