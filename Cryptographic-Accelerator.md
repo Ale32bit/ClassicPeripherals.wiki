@@ -19,7 +19,7 @@ The network name of the Cryptographic Accelerator peripheral is `cryptographic_a
 * `hmacSha256(key: string, data: string, [hex: boolean]): string` Hash data with the `SHA256` algorithm and HMAC key.
 * `hmacSha512(key: string, data: string, [hex: boolean]): string` Hash data with the `SHA512` algorithm and HMAC key.
 
-#### BLAKE3 (upcoming)
+#### BLAKE3 (v0.6.1+)
 
 * `blake3(data: string, [hex: boolean], [mode: string], [param: string], [outputSize: number]): string` Hash data with the `BLAKE3` algorithm.
 
