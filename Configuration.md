@@ -25,6 +25,10 @@ radioTowerMinHeight = 2
 # range: 1 - 2147483647
 # default: 128
 radioTowerSegmentRange = 128
+# The minimum Y coordinate of the radio tower for maximum effective range.
+# range: -2147483648 - 2147483647
+# default: 96
+radioTowerMinY = 96
 # The loss factor of the radio tower.
 # range: 0.0 - 1.0
 # default: 0.15
@@ -54,5 +58,4 @@ enderModemCrossDimensionalRange = 8.0
 # Enable the improvement of the Redstone Relay event.
 # default: true
 betterRedstoneRelayEvent = true
-
 ```
