@@ -1,3 +1,3 @@
-Welcome to the **ClassicPeripherals** wiki!
+# This wiki has moved to https://peripherals.proto.land/
 
-Check out the sidebar for documentation regarding the mod features.
+Content here is no longer maintained!
